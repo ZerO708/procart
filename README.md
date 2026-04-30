@@ -84,7 +84,7 @@ A modern, fully-featured e-commerce storefront built with **React 19**, **Vite**
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/procart.git
+git clone https://github.com/ZerO708/procart.git
 cd ProCart
 ```
 
@@ -329,16 +329,16 @@ This project is licensed under the **MIT License** - see the LICENSE file for de
 
 ## 👨‍💻 Author
 
-**ProCart Development Team**
+**[ZerO708](https://github.com/ZerO708)**
 
 ---
 
 ## 📞 Support
 
 For support, please:
-- Open an issue on GitHub
+- Open an issue on [GitHub Issues](https://github.com/ZerO708/procart/issues)
 - Contact us via the Contact Us page
-- Email: support@procart.com
+- Check the [GitHub repository](https://github.com/ZerO708/procart)
 
 ---
 
